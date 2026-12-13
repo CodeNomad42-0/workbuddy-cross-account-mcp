@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "workbuddy-cross-account-mcp"
+version = "1.0.0"
+description = "Read WorkBuddy conversations left by other accounts on this machine and migrate them into the current chat (MCP stdio server)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "CodeNomad42-0" }]
+keywords = ["mcp", "model-context-protocol", "workbuddy", "cross-account", "migration"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: MacOS",
+]
+dependencies = []
+
+[project.scripts]
+workbuddy-cross-account-mcp = "server:main"
+
+[tool.setuptools]
+py-modules = ["server", "wbstore"]

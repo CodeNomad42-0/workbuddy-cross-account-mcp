@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "workbuddy-cross-account": {
+      "transport": "stdio",
+      "command": "/usr/bin/python3",
+      "args": ["/ABSOLUTE/PATH/TO/workbuddy-cross-account-mcp/server.py"],
+      "description": "跨账号读取本机 WorkBuddy 历史账号的本地会话，并把内容迁移到当前对话",
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}
